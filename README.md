@@ -6,8 +6,7 @@ I work on software security at [HeroDevs](https://www.herodevs.com/about-us), in
 
 ### 🛠️ Projects
 
-- 🌐 [edezekiel-web](https://github.com/edezekiel/edezekiel-web): my personal site, built with Astro
-- 🔵 [dotfiles](https://github.com/edezekiel/dotfiles): dotfiles configuration, kept in a bare git repository.
+- 🌐 [edezekiel-web](https://edezekiel.com/): my personal site, built with Astro
 - 🛡️ [openvex-js](https://github.com/edezekiel/openvex-js): TypeScript library for creating and managing OpenVEX documents
 - 🌳 [The Treehouse](https://edezekiel.com/treehouse/): a backyard build, documented as it happens
 - 🧪 [inject-mocks](https://github.com/edezekiel/ngx-unit-test): simplify Angular unit testing with automatic mock injection
